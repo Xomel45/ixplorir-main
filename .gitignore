@@ -1,34 +1,27 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
+# Compiled object files
 *.slo
 *.lo
 *.o
 *.obj
 
-# Precompiled Headers
+# Precompiled headers
 *.gch
 *.pch
 
 # Linker files
 *.ilk
 
-# Debugger Files
+# Debug info
 *.pdb
+*.dwo
 
-# Compiled Dynamic libraries
+# Shared libraries
 *.so
+*.so.*
 *.dylib
 *.dll
-*.so.*
 
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
+# Static libraries
 *.lai
 *.la
 *.a
@@ -39,31 +32,40 @@
 *.out
 *.app
 
+# Fortran modules
+*.mod
+*.smod
+
 # Build directories
 build/
 Build/
 build-*/
 
-# CMake generated files
+# CMake generated
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
 install_manifest.txt
+Makefile
+
+# compile_commands.json генерируется локально через cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
 compile_commands.json
 
-# Temporary files
+# Temporary & editor files
 *.tmp
 *.log
 *.bak
 *.swp
+*~
+
+# IDE
+.idea/
+.vscode/
+*.user
 
 # vcpkg
 vcpkg_installed/
 
-# debug information files
-*.dwo
-
-# test output & cache
+# Test output & clangd cache
 Testing/
 .cache/
